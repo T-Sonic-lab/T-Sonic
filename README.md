@@ -21,3 +21,6 @@
 * **Python**（GitHubで公開中）
 * **Android Java**
 * **C#**
+
+---
+![T-Sonic Image 1](/image/T-Sonic.jpg)
