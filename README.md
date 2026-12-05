@@ -5,8 +5,8 @@
 #### 🚀 GitHubで公開中のアプリ
 * **[SI Audio M/C (AI音楽DJ)] (https://github.com/T-Sonic-lab/SI_Audio_MC)**
 
-  ローカルLLM、Ollamaを使用したPythonのAI音楽DJアプリ。
-  複数フォルダをまとめて連続演奏することが出来ます。
+  ローカルLLM、Ollamaを使用したPythonのAI音楽DJアプリ。<br>
+  複数フォルダからAIが精選してピックアップした音楽をクロスフェードで連続演奏します。
 
 #### 📦 その他の公開場所
 * **[Vector 公開ページ] (https://www.vector.co.jp/vpack/browse/person/an064161.html)**
